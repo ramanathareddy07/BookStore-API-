@@ -1,0 +1,193 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body with gradient background */
+body {
+  background: linear-gradient(120deg, #ffe29f, #ffa99f 50%, #c3cfe2 100%);
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #667eea 10%, #764ba2 100%);
+  color: white;
+  padding-bottom: 18px;
+  border-bottom-left-radius: 26px;
+  border-bottom-right-radius: 26px;
+  box-shadow: 0 6px 24px rgba(105, 58, 226, 0.21);
+}
+
+h1 {
+  text-align: center;
+  padding: 24px;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+}
+
+header p {
+  text-align: center;
+  margin-top: -10px;
+  font-size: 1.07rem;
+  color: #fffbe1;
+}
+
+/* Container Layout */
+.container,
+main {
+  max-width: 1100px;
+  margin: 34px auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 36px;
+  padding: 0 32px;
+}
+
+/* Card Style */
+.card,
+.form-section,
+.list-section {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(244, 97, 97, 0.14);
+  transition: transform 0.22s, box-shadow 0.22s;
+}
+
+.card:hover,
+.form-section:hover,
+.list-section:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 16px 36px rgba(244, 97, 97, 0.18);
+}
+
+/* Form Headings */
+h2 {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 16px;
+  font-size: 1.35rem;
+}
+
+/* Form */
+form label {
+  display: block;
+  margin: 12px 0 7px;
+  font-weight: bold;
+  color: #622774;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1.5px solid #c3cfe2;
+  border-radius: 9px;
+  outline: none;
+  background: linear-gradient(135deg, #ffecd2 80%, #fcb69f 30%);
+  transition: border 0.25s, box-shadow 0.25s;
+  box-shadow: 0 0 0 rgba(0,0,0,0);
+}
+
+form input:focus {
+  border: 2px solid #38f9d7;
+  box-shadow: 0 6px 12px rgba(67,233,123,0.07);
+}
+
+/* Buttons */
+button,
+.btn-small {
+  background: linear-gradient(135deg, #667eea, #38f9d7 90%);
+  border: none;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: all 0.26s;
+  margin-right: 7px;
+}
+
+button:hover,
+.btn-small:hover {
+  background: linear-gradient(135deg, #ff6a88 10%, #ff99ac 100%);
+  transform: scale(1.07);
+}
+
+.btn-delete {
+  background: linear-gradient(135deg, #ff5f6d 5%, #ffc371 80%);
+  color: white;
+  font-weight: 600;
+}
+
+.btn-delete:hover {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b 90%);
+}
+
+/* Books List */
+.book-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(100deg, #fafafa 70%, #fffbe1 100%);
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 13px;
+  box-shadow: 0 4px 16px rgba(150, 150, 235, 0.10);
+  border: 1px solid #fcb69f;
+  transition: box-shadow 0.18s, background 0.18s;
+}
+
+.book-item:hover {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb 100%);
+  box-shadow: 0 8px 20px rgba(161,196,253,0.14);
+}
+
+.book-details strong {
+  font-size: 1.15rem;
+  color: #333;
+}
+
+.book-details small {
+  color: #5a5a5a;
+  font-size: 0.97rem;
+}
+
+/* Search Bar */
+#search {
+  width: 100%;
+  padding: 13px;
+  border-radius: 12px;
+  border: 2px solid #fcb69f;
+  margin-bottom: 24px;
+  outline: none;
+  background: linear-gradient(135deg, #c3cfe2 50%, #fffbe1 100%);
+  font-size: 1.06rem;
+  transition: border 0.28s, box-shadow 0.18s;
+}
+
+#search:focus {
+  border: 2.5px solid #43e97b;
+  box-shadow: 0 3px 10px rgba(67,233,123,0.10);
+}
+
+/* Messages */
+#msg {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 17px;
+  color: #ff416c;
+  font-size: 1.02rem;
+  background: linear-gradient(135deg, #fffbe1 50%, #ffa99f 100%);
+  border-radius: 8px;
+  padding: 6px 0;
+  box-shadow: 0 2px 7px rgba(155,155,155,0.07);
+}
